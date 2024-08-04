@@ -1,5 +1,3 @@
-# MVP Feature List
-
 * User Log-In
 * User Log-out
 * User Sign Up
